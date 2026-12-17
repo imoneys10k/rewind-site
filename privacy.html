@@ -44,7 +44,7 @@
     <!-- 简体中文 -->
     <article class="article" data-lang="zh-Hans">
       <h1>隐私政策</h1>
-      <p class="meta">Capstan（iOS · com.imoneys10k.rewind） · 生效日期：2026 年 12 月 12 日</p>
+      <p class="meta">Capstan（iOS · com.imoneys10k.rewind） · 生效日期：2026 年 12 月 16 日</p>
 
       <div class="card">
         <h2>简单来说</h2>
@@ -63,20 +63,24 @@
       <p>卸载 Capstan 时，上述本地数据会一并删除；若您的设备开启了 Apple iCloud 云备份，它们会按系统机制随整机加密备份。</p>
 
       <h2>二、iCloud 同步（Capstan Pro 可选开启）</h2>
-      <p>若您拥有 Capstan Pro 并在「设置」中主动开启 iCloud 同步，您的自建磁带、外观设置、聆听记录与可选的导入音频文件将通过您自己的个人 iCloud 容器（<code>iCloud.com.imoneys10k.rewind</code>）在您的设备间同步。数据由 Apple iCloud 管理，开发者无法访问或读取。</p>
+      <p>若您拥有 Capstan Pro 且 iCloud 同步已开启，您的自建磁带、外观设置、聆听记录与可选的导入音频文件将通过您自己的个人 iCloud 容器（<code>iCloud.com.imoneys10k.rewind</code>）在您的设备间同步。数据由 Apple iCloud 管理，开发者无法访问或读取。</p>
 
       <h2>三、Apple Music 与媒体资料库</h2>
-      <p>仅在您主动授权后，Capstan 会通过 iOS 的 MusicKit 与媒体框架读取本机已加入资料库的专辑与歌单，以磁带形式展示并交由 Apple 系统播放器回放。若您拒绝或关闭该权限，仍可正常播放内置磁带与本地导入音乐。</p>
+      <p>仅在您主动授权后，Capstan 会通过 iOS 的 MusicKit 与媒体框架读取本机已加入资料库的专辑与歌单，以磁带形式展示并交由 Apple 系统播放器回放。若您拒绝或关闭该权限，仍可正常播放本地导入的音乐。</p>
+      <p>磁带架会先搜索资料库与本机磁带。如果音乐来源是 Apple Music 且已授权，只有在您输入关键词而本机找不到结果时，Capstan 才会自动将关键词发给 Apple 查询曲库。选择「仅本机」或未授权时，搜索只在本机进行。将搜索结果保存为磁带不会在 Apple Music 创建歌单。</p>
+      <p>导入的动态封面视频保存在本机，不会上传到匹配服务。开启 iCloud 同步后，关闭自动匹配或在线歌词会同步到其他设备。重新开启需在每台设备上确认。</p>
+      <p>「自动匹配 Apple Music 动态封面」默认开启。使用一般 Wi-Fi 且没有已导入的视频时，Capstan 会向 Apple 核对歌曲和专辑编号，并把专辑数字编号发给 artwork.boidu.dev 查询动态封面。该服务可看到连接 IP，不会收到您的账号、整份资料库或音频。视频从 Apple 加载。可在「主机与设置 → 小组件与内容」关闭自动匹配。只关闭小组件动态封面不会关闭 App 内匹配。</p>
+      <p>「小组件在线歌词」默认开启。Apple Music 曲目缺少本地歌词时，App 会将当前曲名、歌手和时长发送至 <a href="https://lrclib.net/docs">LRCLIB</a> 匹配歌词。服务可看到连接 IP，不会收到您的账号、整份歌单或音频。可在「主机与设置 → 小组件与内容」关闭。单独隐藏一张卡片的歌词只改变这张卡片的显示。</p>
 
       <h2>四、从其他平台导入（链接解析与本机截图识别）</h2>
       <p>当您在「从其他平台导入」中主动粘贴公开分享链接或公开歌单链接时，Capstan 仅向对应公开页面读取歌名与歌手，以匹配 Apple Music 目录并为您创建个人歌单——<strong>不登录第三方账号、不携带个人 Cookie，也不下载或串流第三方音频文件</strong>。当您选取歌单截图时，文字识别完全在您的 iPhone 本地通过系统 Vision 框架完成，图片不会离开设备。</p>
 
       <h2>五、照片选择、文件导入与本地通知</h2>
       <p>背景图片、头像及自建 Mixtape 封面均通过系统原生的照片选择器（PhotosPicker）获取，应用仅读取您明确勾选的图片，<strong>不需要申请完整相册访问权限</strong>。从「文件」导入音乐时，仅复制您手动选择的音频文件或文件夹。</p>
-      <p>当您在「设置」开启「翻面提醒」并授予通知权限后，Capstan 仅在设备本地调度系统通知，在应用位于后台且磁带一面播完时提醒翻面。该功能完全离线运行，<strong>不使用远程推送服务（APNs）</strong>。</p>
+      <p>当您在「主机与设置 → 播放与声音」开启「翻面提醒」并授予通知权限后，Capstan 仅在设备本地调度系统通知，在应用位于后台且磁带一面播完时提醒翻面。该功能完全离线运行，<strong>不使用远程推送服务（APNs）</strong>。</p>
 
       <h2>六、专辑故事与公开目录查询（可随时关闭）</h2>
-      <p>打开磁带盒查看专辑背景介绍时，Capstan 仅发送专辑名、曲目名和艺人名至 Apple 公开目录（iTunes Search API）、维基百科（Wikimedia 基金会）和 MusicBrainz（MetaBrainz 基金会）查询简介与发行资料。请求不包含可识别您身份的信息；目标服务端可看到网络连接 IP 并依其各自隐私政策处理。您可随时在「设置」中关闭「专辑故事」。</p>
+      <p>打开磁带盒查看专辑背景介绍时，Capstan 仅发送专辑名、曲目名和艺人名至 Apple 公开目录（iTunes Search API）、维基百科（Wikimedia 基金会）和 MusicBrainz（MetaBrainz 基金会）查询简介与发行资料。请求不包含可识别您身份的信息；目标服务端可看到网络连接 IP 并依其各自隐私政策处理。您可随时在「主机与设置 → 小组件与内容」关闭「专辑故事」。</p>
 
       <h2>七、应用内购买</h2>
       <p>Capstan Pro 的年订、月订与一次性永久买断全部由 Apple 通过 App Store（StoreKit）独立处理。开发者无法访问、存储或查看您的支付方式、账单详情或 Apple 账户信息。</p>
@@ -91,7 +95,7 @@
     <!-- 繁体中文 -->
     <article class="article hidden" data-lang="zh-Hant">
       <h1>隱私權政策</h1>
-      <p class="meta">Capstan（iOS · com.imoneys10k.rewind） · 生效日期：2026 年 12 月 12 日</p>
+      <p class="meta">Capstan（iOS · com.imoneys10k.rewind） · 生效日期：2026 年 12 月 16 日</p>
 
       <div class="card">
         <h2>簡單說</h2>
@@ -103,10 +107,14 @@
       <p>設定、機身與漆色選擇、磁帶主題與著色偏好、收藏、聆聽紀錄、拆封過的磁帶、自建 Mixtape 編排、從「檔案」匯入的音樂，以及你選的背景照片、頭像與自訂封面，預設只存在 App 自己的本機資料夾裡，不會上傳到開發者伺服器。刪除 App 即一併刪除；若開啟系統 iCloud 備份，會隨裝置一起備份。</p>
 
       <h2>二、iCloud 同步（Capstan Pro 可選開啟）</h2>
-      <p>若你是 Capstan Pro 會員並在「設定」主動開啟 iCloud 同步，自建磁帶、設定、聆聽紀錄與可選的匯入音檔會透過你自己的個人 iCloud 空間在裝置間同步。資料由 Apple iCloud 管理，開發者無法存取。</p>
+      <p>若你是 Capstan Pro 會員且已啟用 iCloud 同步，自建磁帶、設定、聆聽紀錄與可選的匯入音檔會透過你自己的個人 iCloud 空間在裝置間同步。資料由 Apple iCloud 管理，開發者無法存取。</p>
 
       <h2>三、Apple Music</h2>
-      <p>經你允許後，Capstan 透過 MusicKit 與媒體框架讀取這台 iPhone 的音樂資料庫，將歌單和專輯顯示為磁帶，並交由系統播放器播放。內建與匯入磁帶可在未授權時使用。</p>
+      <p>經你允許後，Capstan 透過 MusicKit 與媒體框架讀取這台 iPhone 的音樂資料庫，將歌單和專輯顯示為磁帶，並交由系統播放器播放。未授權時仍可播放從「檔案」匯入的音樂。</p>
+      <p>磁帶架會先搜尋資料庫與本機磁帶。若音樂來源為 Apple Music 且已授權，只有在你輸入關鍵字而本機找不到結果時，Capstan 才會自動將關鍵字傳給 Apple 查詢曲庫。選用「僅限本機」或未授權時，搜尋只在本機進行。將搜尋結果存成磁帶不會在 Apple Music 建立歌單。</p>
+      <p>匯入的動態封面影片保存在本機，不會上傳至匹配服務。使用 iCloud 同步時，關閉自動匹配或線上歌詞會同步到其他裝置。重新開啟需要在各裝置上確認。</p>
+      <p>「自動匹配 Apple Music 動態封面」預設開啟。使用一般 Wi-Fi 且沒有已匯入的影片時，Capstan 會向 Apple 核對歌曲及專輯編號，並將專輯數字編號傳送至 artwork.boidu.dev 查詢動態封面。該服務可看到連線 IP，不會收到帳號、整份資料庫或音訊。影片由 Apple 載入。可在「主機與設定 → 小工具與內容」關閉自動匹配。只關閉小工具動態封面不會關閉 App 內匹配。</p>
+      <p>「小工具線上歌詞」預設開啟。Apple Music 曲目缺少本機歌詞時，App 會向 <a href="https://lrclib.net/docs">LRCLIB</a> 傳送目前曲名、歌手與時長以比對歌詞。服務可看到連線 IP，不會收到帳號、整份歌單或音訊。可在「主機與設定 → 小工具與內容」關閉。隱藏單張卡片的歌詞只調整該卡片的顯示。</p>
 
       <h2>四、從其他平台匯入</h2>
       <p>當你主動貼上公開歌單或分享連結時，App 僅向該公開網頁讀取歌名與歌手以比對 Apple Music 目錄，不登入、不附帶帳號資訊，也不下載或串流第三方音檔；選取歌單截圖辨識曲目時，文字辨識完全在這台 iPhone 本機完成，圖片不會離開裝置。</p>
@@ -115,7 +123,7 @@
       <p>背景照片、頭像與自建 Mixtape 封面皆透過系統的照片選擇器取得，App 只拿到你選的那一張，不需要完整相簿權限。匯入音樂時，只複製你在「檔案」裡手動選取的檔案。翻面提醒為純本機離線通知，不使用任何遠端推播伺服器（APNs），隨時可在 App 或 iOS「設定」關閉。</p>
 
       <h2>六、專輯故事（可隨時關閉）</h2>
-      <p>打開磁帶盒時，App 會將專輯名、歌名和作者名送到 Apple 的公開目錄（iTunes Search API）、維基百科（Wikimedia 基金會）與 MusicBrainz（MetaBrainz 基金會），查回介紹和發行資料。不會送出任何識別你的資訊；但這些服務和所有網站一樣看得到連線的 IP 位址，並依各自隱私權政策處理。可隨時在「設定」關閉「專輯故事」。</p>
+      <p>打開磁帶盒時，App 會將專輯名、歌名和作者名送到 Apple 的公開目錄（iTunes Search API）、維基百科（Wikimedia 基金會）與 MusicBrainz（MetaBrainz 基金會），查回介紹和發行資料。不會送出任何識別你的資訊；但這些服務和所有網站一樣看得到連線的 IP 位址，並依各自隱私權政策處理。可隨時在「主機與設定 → 小工具與內容」關閉「專輯故事」。</p>
 
       <h2>七、購買</h2>
       <p>Capstan Pro 的訂閱與永久買斷均由 Apple 透過 App Store 處理，開發者看不到你的付款資料或 Apple 帳號。</p>
@@ -130,7 +138,7 @@
     <!-- English -->
     <article class="article hidden" data-lang="en">
       <h1>Privacy Policy</h1>
-      <p class="meta">Capstan (iOS · com.imoneys10k.rewind) · Effective Date: December 12, 2026</p>
+      <p class="meta">Capstan (iOS · com.imoneys10k.rewind) · Effective Date: December 16, 2026</p>
 
       <div class="card">
         <h2>In Short</h2>
@@ -142,10 +150,14 @@
       <p>Your preferences, deck and shell paint selections, cassette themes, favorites, listening history, unboxed tape state, custom Mixtapes, audio imported from Files, and chosen backdrop, avatar, or custom cover images stay strictly inside Capstan's local sandbox by default. Deleting the app removes them. If iCloud Backup is enabled on your iPhone, Apple backs them up with your device.</p>
 
       <h2>2. iCloud Sync (Optional for Capstan Pro)</h2>
-      <p>If you have Capstan Pro and turn on iCloud Sync in Settings, your custom mixtapes, preferences, listening history, and optionally imported audio files sync across your devices through your personal iCloud container. Data is managed by Apple iCloud and cannot be accessed by the developer.</p>
+      <p>If you have Capstan Pro and iCloud Sync is enabled, your custom mixtapes, preferences, listening history, and optionally imported audio files sync across your devices through your personal iCloud container. Data is managed by Apple iCloud and cannot be accessed by the developer.</p>
 
-      <h2>3. Apple Music Library</h2>
-      <p>With your permission, Capstan reads albums and playlists already in your Apple Music library to present them as cassettes and plays them through Apple's system players. Built-in and imported cassettes remain fully usable without granting access.</p>
+      <h2>3. Apple Music Library and Catalog</h2>
+      <p>With your permission, Capstan reads albums and playlists already in your Apple Music library to present them as cassettes and plays them through Apple's system players. You can still play music imported from Files without granting access.</p>
+      <p>The rack searches your library and local tapes first. If you use Apple Music as your music source and have granted access, Capstan automatically sends your search terms to Apple to search the catalog only when there are no local matches. With “On This iPhone” selected or without permission, rack searches stay on your device. Saving search results as a cassette does not create a playlist in Apple Music.</p>
+      <p>Imported motion artwork videos stay on this device and are not sent to the matching service. With iCloud sync, turning off matching or online lyrics applies to all synced devices. Turning either back on requires confirmation on each device.</p>
+      <p>Automatic matching for Apple Music motion artwork is on by default. On a regular Wi-Fi connection, if there is no imported video, Capstan checks song and album identifiers with Apple and sends the numeric album ID to artwork.boidu.dev. The service can see the connection IP address. It does not receive your account, full library or audio. Videos load from Apple. Turn off automatic matching in Decks &amp; Settings → Widgets &amp; Content. Turning off widget animation alone leaves matching enabled in the app.</p>
+      <p>Online widget lyrics are on by default. If local lyrics are missing for an Apple Music track, Capstan sends its title, artist and duration to <a href="https://lrclib.net/docs">LRCLIB</a>. The service sees the connection IP address. Capstan does not send your account, playlist or audio. Turn off online lyrics in Decks &amp; Settings → Widgets &amp; Content to stop lookups. Hiding lyrics on an individual widget only changes that widget’s layout.</p>
 
       <h2>4. Import from Other Services</h2>
       <p>When you paste a public playlist or share link, Capstan reads only public track titles and artists to match them in the Apple Music catalog—without signing in, sending account data, or downloading/streaming third-party audio. When importing from playlist screenshots, text recognition runs entirely on your iPhone and images never leave your device.</p>
@@ -154,7 +166,7 @@
       <p>Backdrops, profile avatars, and custom Mixtape covers use Apple's system photo picker (PhotosPicker). Capstan receives only the image you select and never asks for full Photos library permission. Audio imports copy only the files or folders you pick in Files. Optional side-flip reminders are scheduled offline on your device without remote push notifications (APNs).</p>
 
       <h2>6. Album Liner Notes (Optional)</h2>
-      <p>When opening a cassette case, Capstan may send only the album title, track title, and artist name to Apple's public iTunes Search API, Wikipedia (Wikimedia Foundation), and MusicBrainz (MetaBrainz Foundation) to fetch release details and liner notes. No personal identifiers are sent, though like any web request those services see your IP address under their own privacy policies. You can disable Album Stories anytime in Settings.</p>
+      <p>When opening a cassette case, Capstan may send only the album title, track title, and artist name to Apple's public iTunes Search API, Wikipedia (Wikimedia Foundation), and MusicBrainz (MetaBrainz Foundation) to fetch release details and liner notes. No personal identifiers are sent, though like any web request those services see your IP address under their own privacy policies. You can disable Album Stories in Decks &amp; Settings → Widgets &amp; Content.</p>
 
       <h2>7. In-App Purchases</h2>
       <p>Capstan Pro subscriptions and lifetime purchases are processed exclusively by Apple through the App Store (StoreKit). The developer never sees your payment details or Apple Account.</p>
