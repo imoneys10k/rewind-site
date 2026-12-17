@@ -3,32 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Capstan 使用帮助与支持</title>
-  <meta name="description" content="Capstan iOS 随身听磁带机使用帮助、常见问题与联系反馈。">
-  <meta name="page-title-zh-Hans" content="Capstan 使用帮助与支持">
-  <meta name="page-title-zh-Hant" content="Capstan 使用說明與支援">
+  <title>Capstan 帮助与支持</title>
+  <meta name="description" content="Capstan iOS 随身听磁带机帮助、常见问题与联系反馈。">
+  <meta name="page-title-zh-Hans" content="Capstan 帮助与支持">
+  <meta name="page-title-zh-Hant" content="Capstan 支援與支援">
   <meta name="page-title-en" content="Capstan Support & FAQ">
   <link rel="icon" type="image/png" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#e9edf0">
+  <link rel="stylesheet" href="style.css?v=46c">
 </head>
-<body>
+<body class="support">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <img src="icon.png" alt="Capstan 图标" width="28" height="28">
+        <svg viewBox="0 0 44 30" width="42" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5">
+          <rect x="2" y="2" width="40" height="26" rx="6"/>
+          <circle cx="13" cy="14" r="4"/><circle cx="31" cy="14" r="4"/>
+          <path d="M9 27l3-5h20l3 5"/></svg>
         <span>Capstan</span>
       </a>
       <nav class="nav" aria-label="主导航">
-        <a href="index.html" data-lang="zh-Hans">作品介绍</a>
-        <a href="support.html" class="active" data-lang="zh-Hans">使用帮助</a>
-        <a href="privacy.html" data-lang="zh-Hans">隐私政策</a>
+        <a href="index.html" data-lang="zh-Hans">随身听</a>
+        <a href="support.html" aria-current="page" class="active" data-lang="zh-Hans">帮助</a>
+        <a href="privacy.html" data-lang="zh-Hans">隐私</a>
 
-        <a href="index.html" class="hidden" data-lang="zh-Hant">作品介紹</a>
-        <a href="support.html" class="active hidden" data-lang="zh-Hant">使用說明</a>
-        <a href="privacy.html" class="hidden" data-lang="zh-Hant">隱私權政策</a>
+        <a href="index.html" class="hidden" data-lang="zh-Hant">隨身聽</a>
+        <a href="support.html" aria-current="page" class="active hidden" data-lang="zh-Hant">支援</a>
+        <a href="privacy.html" class="hidden" data-lang="zh-Hant">隱私</a>
 
         <a href="index.html" class="hidden" data-lang="en">Overview</a>
-        <a href="support.html" class="active hidden" data-lang="en">Support</a>
+        <a href="support.html" aria-current="page" class="active hidden" data-lang="en">Support</a>
         <a href="privacy.html" class="hidden" data-lang="en">Privacy</a>
 
         <div class="lang-switch" role="group" aria-label="Language">
@@ -43,8 +47,8 @@
   <main class="narrow">
     <!-- 简体中文 -->
     <div class="article" data-lang="zh-Hans">
-      <h1>使用帮助与支持</h1>
-      <p class="meta">Capstan · 装在 iPhone 里的 3D 拟真随身听磁带机</p>
+      <h1>使用帮助</h1>
+      <p class="meta">Capstan &nbsp;/&nbsp; iPhone</p>
 
       <div class="card">
         <h2>联系作者与问题反馈</h2>
@@ -54,67 +58,56 @@
 
       <h2>常见问题</h2>
       <div class="faq-list">
-        <section class="faq-item">
-          <h3>第一次打开，如何听到第一首歌？</h3>
+        <details open class="faq-item"><summary>第一次打开，如何听到第一首歌？</summary>
           <p>开箱后，点左下角的磁带架。Capstan 不附带音乐。点「导入」→「选歌」，从「文件」选择自己的音频。打开磁带盒，轻点曲名开始播放，也可以点「拆封并装入」，再按机身上的 PLAY。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>拒绝 Apple Music 权限后，还能播放音乐吗？</h3>
+        <details class="faq-item"><summary>拒绝 Apple Music 权限后，还能播放音乐吗？</summary>
           <p>可以。从「文件」导入和播放本地音乐无需订阅 Apple Music。之前拒绝了访问请求，可以在磁带架的「专辑」页点「打开设置」。如果系统限制了访问权限，仍可从「导入」选歌。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>如何接入 Apple Music 或从其他平台迁移歌单？</h3>
+        <details class="faq-item"><summary>如何接入 Apple Music 或从其他平台迁移歌单？</summary>
           <p>在「⋯」→「播放与声音」→「音乐来源」选择 Apple Music 并允许访问资料库。在磁带架搜索歌曲、歌手或专辑。资料库没有匹配结果时，会显示 Apple Music 搜索结果。选曲后点「定制磁带」，保存不会改动原歌单。要迁移其他平台的歌单，请点「导入」→「从其他平台导入」。播放 Apple Music 曲库内容需要相应订阅。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>如何导入本地音频或制作专属双面 Mixtape？</h3>
+        <details class="faq-item"><summary>如何导入本地音频或制作专属双面 Mixtape？</summary>
           <p>在磁带架中点击「导入」→「选歌」或「选文件夹」，从系统「文件」中选取本地音频即可生成自录磁带。Capstan Pro 用户还可在「自建」分区新建 Mixtape，自由混编导入的音频与 Apple Music 曲目，并编排 A / B 双面顺序与封面。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>如何切换主机、为 Model 003 上色或更换磁带主题？</h3>
+        <details class="faq-item"><summary>如何切换主机、为 Model 003 上色或更换磁带主题？</summary>
           <p>点右下角「⋯」，在顶部选择 Model 001 或 Model 002。Pro 可使用 Model 003 和 Model 004。选中 Model 003 后，可以点「机身上色」。要换主题，请打开「磁带与背景」→「默认磁带主题」，或打开磁带盒单独设置。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>如何翻面？退到后台播完一面会有提醒吗？</h3>
+        <details class="faq-item"><summary>如何翻面？退到后台播完一面会有提醒吗？</summary>
           <p>点底部歌名，再点「翻面」。也可以按 EJECT，取出磁带，轻点翻面后装回。允许通知并在「⋯」→「播放与声音」开启「翻面提醒」。只有检测到整面播放结束才会提醒，暂停不会启动倒计时。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>锁屏、耳机控制与打断续听支持吗？</h3>
+        <details class="faq-item"><summary>锁屏、耳机控制与打断续听支持吗？</summary>
           <p>可从锁屏、控制中心和耳机控制播放。使用扬声器播放本地音乐时，如果希望与其他 App 的音频混合播放，请在「⋯」→「播放与声音」打开「沉浸播放」。这时锁屏可能暂时不显示播控。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>已购买 Capstan Pro，更换手机后如何恢复？</h3>
+        <details class="faq-item"><summary>已购买 Capstan Pro，更换手机后如何恢复？</summary>
           <p>点「⋯」→「我的」→「Capstan Pro」→「恢复购买」。请使用购买时的 Apple 账户。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>如何管理订阅或申请退款？</h3>
+        <details class="faq-item"><summary>如何管理订阅或申请退款？</summary>
           <p>所有订阅与买断均由 Apple 通过 App Store 处理。已订阅用户可在「我的」→「Capstan Pro」点选「管理订阅」调整方案或取消续订；如需申请退款，可在该页点选「申请退款」，或前往 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a> 提交。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>如何切换小组件或关闭在线查询？</h3>
+        <details class="faq-item"><summary>如何切换小组件或关闭在线查询？</summary>
           <p>长按桌面小组件，选择「编辑小组件」切换布局或调整歌词显示。在 App 里点「⋯」→「小组件与内容」可分别关闭在线歌词和动态封面自动匹配。两项默认开启，只换布局仍会查询。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>收藏、聆听记录与导入的音乐会跨设备同步吗？</h3>
+        <details class="faq-item"><summary>收藏、聆听记录与导入的音乐会跨设备同步吗？</summary>
           <p>Pro 用户可以在「⋯」→「iCloud 同步」选择同步内容，导入的音乐需另行开启。关闭联网补词或自动匹配动态封面会同步到已开启同步的设备，重新开启需要在每台设备确认。</p>
-        </section>
+        </details>
       </div>
     </div>
 
     <!-- 繁体中文 -->
     <div class="article hidden" data-lang="zh-Hant">
-      <h1>使用說明與支援</h1>
-      <p class="meta">Capstan · 放進 iPhone 裡的 3D 擬真隨身聽磁帶機</p>
+      <h1>使用說明</h1>
+      <p class="meta">Capstan &nbsp;/&nbsp; iPhone</p>
 
       <div class="card">
         <h2>聯絡與問題回饋</h2>
@@ -124,67 +117,56 @@
 
       <h2>常見問題</h2>
       <div class="faq-list">
-        <section class="faq-item">
-          <h3>第一次打開，要怎麼聽到第一首歌？</h3>
+        <details open class="faq-item"><summary>第一次打開，要怎麼聽到第一首歌？</summary>
           <p>開箱後，點左下角的磁帶架。Capstan 不附音樂。點「匯入」→「選歌」，從「檔案」選取自己的音樂。打開磁帶盒，點曲名開始播放，也可以點「拆封並裝入」，再按機身上的 PLAY。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>拒絕 Apple Music 權限後，還能放音樂嗎？</h3>
+        <details class="faq-item"><summary>拒絕 Apple Music 權限後，還能放音樂嗎？</summary>
           <p>可以。從「檔案」匯入與播放本機音樂不需要訂閱 Apple Music。先前拒絕取用時，可在磁帶架的「專輯」頁點「打開設定」。若系統限制取用，仍可從「匯入」選歌。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>怎麼加入 Apple Music 或從其他平台匯入歌單？</h3>
+        <details class="faq-item"><summary>怎麼加入 Apple Music 或從其他平台匯入歌單？</summary>
           <p>在「⋯」→「播放與聲音」→「音樂來源」選 Apple Music 並允許取用資料庫。在磁帶架搜尋歌曲、歌手或專輯。資料庫裡沒有相符項目時，會顯示 Apple Music 搜尋結果。選曲後點「自訂磁帶」，儲存不會更動原來的播放列表。要移轉其他平台的歌單，請點「匯入」→「從其他平台匯入」。播放 Apple Music 曲庫內容需要相應訂閱。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>怎麼匯入自己的音樂或自建 Mixtape？</h3>
+        <details class="faq-item"><summary>怎麼匯入自己的音樂或自建 Mixtape？</summary>
           <p>在磁帶架點「匯入」→「選歌」或「選資料夾」，從「檔案」選取音訊即可。Capstan Pro 用戶還可在「自建」分區建立專屬雙面 Mixtape，跨音源自由編排曲目與封面。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>怎麼切換主機、幫 Model 003 上色或套用磁帶主題？</h3>
+        <details class="faq-item"><summary>怎麼切換主機、幫 Model 003 上色或套用磁帶主題？</summary>
           <p>點右下角「⋯」，在頂部選 Model 001 或 Model 002。Pro 可使用 Model 003 與 Model 004。選用 Model 003 後可以點「機身上色」。要換主題，請打開「磁帶與背景」→「預設磁帶主題」，或打開磁帶盒個別設定。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>怎麼翻面？切到背景播完一面會提醒嗎？</h3>
+        <details class="faq-item"><summary>怎麼翻面？切到背景播完一面會提醒嗎？</summary>
           <p>點底部歌名，再按「翻面」。也可按 EJECT、取出磁帶，輕點翻面後裝回。允許通知並在「⋯」→「播放與聲音」開啟「翻面提醒」。只在偵測到整面播放結束時提醒，暫停不會啟動倒數。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>鎖定畫面、耳機控制與打斷後續聽支援嗎？</h3>
+        <details class="faq-item"><summary>鎖定畫面、耳機控制與打斷後續聽支援嗎？</summary>
           <p>可從鎖定畫面、控制中心或耳機控制播放。透過喇叭播放本機音樂時，若希望與其他 App 的音訊混音，請在「⋯」→「播放與聲音」開啟「沉浸播放」。此時鎖定畫面可能暫時不顯示播放控制項。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>買了 Capstan Pro，換手機後怎麼恢復？</h3>
+        <details class="faq-item"><summary>買了 Capstan Pro，換手機後怎麼恢復？</summary>
           <p>點「⋯」→「我的」→「Capstan Pro」→「恢復購買」。請使用當初購買的 Apple 帳號。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>怎麼管理訂閱或申請退款？</h3>
+        <details class="faq-item"><summary>怎麼管理訂閱或申請退款？</summary>
           <p>所有訂閱與買斷均由 Apple 處理。已訂閱用戶可於「我的」→「Capstan Pro」點選「管理訂閱」；如需退款，可直接在該頁點選「申請退款」，或前往 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>如何切換小工具或關閉線上查詢？</h3>
+        <details class="faq-item"><summary>如何切換小工具或關閉線上查詢？</summary>
           <p>按住主畫面小工具，選「編輯小工具」切換版面或調整歌詞顯示。在 App 裡點「⋯」→「小工具與內容」可分別關閉線上歌詞和動態封面自動匹配。兩項預設開啟，只換版面仍會查詢。</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>收藏和聆聽紀錄會跨裝置同步嗎？</h3>
+        <details class="faq-item"><summary>收藏和聆聽紀錄會跨裝置同步嗎？</summary>
           <p>Pro 用戶可在「⋯」→「iCloud 同步」選擇同步內容，匯入的音樂需另行開啟。關閉線上歌詞或自動匹配動態封面會同步到已啟用同步的裝置，重新開啟需要在每台裝置確認。</p>
-        </section>
+        </details>
       </div>
     </div>
 
     <!-- English -->
     <div class="article hidden" data-lang="en">
       <h1>Support &amp; FAQ</h1>
-      <p class="meta">Capstan · A tactile 3D cassette deck for iPhone</p>
+      <p class="meta">Capstan &nbsp;/&nbsp; iPhone</p>
 
       <div class="card">
         <h2>Contact &amp; Feedback</h2>
@@ -194,91 +176,67 @@
 
       <h2>Frequently Asked Questions</h2>
       <div class="faq-list">
-        <section class="faq-item">
-          <h3>How do I play my first song?</h3>
+        <details open class="faq-item"><summary>How do I play my first song?</summary>
           <p>After unboxing, tap the Rack at the bottom left. Capstan comes without music. Select Imported → Choose Songs and pick your audio from Files. Open the cassette case and tap a song to play it, or tap Unwrap and Load and press PLAY on the deck.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>Can I still play music if I deny Apple Music access?</h3>
+        <details class="faq-item"><summary>Can I still play music if I deny Apple Music access?</summary>
           <p>Yes. You can import and play local files without an Apple Music subscription. If you previously denied access, select Albums on the rack and tap Open Settings. If your iPhone restricts library access, you can still use Imported.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>How do I add Apple Music or import playlists from other services?</h3>
+        <details class="faq-item"><summary>How do I add Apple Music or import playlists from other services?</summary>
           <p>Select ⋯ → Playback &amp; Sound → Music Source → Apple Music and allow access to your library. Search the rack for songs, artists or albums. Apple Music results appear if there is no match in your library. Select tracks and tap Customize Tape. Saving this tape leaves your original playlists unchanged. For other services, choose Imported → Import from Other Services. Streaming catalog tracks requires an Apple Music subscription.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>How do I import audio files or build a custom Mixtape?</h3>
+        <details class="faq-item"><summary>How do I import audio files or build a custom Mixtape?</summary>
           <p>Open the Rack and choose Imported → Choose Songs or Choose Folder. Select your files. Capstan Pro also lets you create a two-sided mixtape under Mixes, arrange songs from different sources and choose a cover.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>How do I switch decks, paint Model 003, or apply a theme globally?</h3>
+        <details class="faq-item"><summary>How do I switch decks, paint Model 003, or apply a theme globally?</summary>
           <p>Tap ⋯ at the bottom right and choose Model 001 or Model 002 at the top. Pro also includes Model 003 and Model 004. Choose Model 003 to see Deck Color. Open Tapes &amp; Backdrop → Default Tape Theme to set a default, or change the theme on a single case.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>How do I flip a cassette, and are there background reminders?</h3>
+        <details class="faq-item"><summary>How do I flip a cassette, and are there background reminders?</summary>
           <p>Tap the track title, then Turn Over. Or press EJECT, take out the cassette, tap it to flip, and slide it back in. Allow notifications and enable Flip Side Alert in ⋯ → Playback &amp; Sound. A detected end of side triggers the alert. Pausing does not start a countdown.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>Do Lock Screen controls and resume after interruptions work?</h3>
+        <details class="faq-item"><summary>Do Lock Screen controls and resume after interruptions work?</summary>
           <p>Yes. Use the Lock Screen, Control Center or your headphones to control playback. To mix local playback on the speaker with audio from other apps, turn on Immersive Playback in ⋯ → Playback &amp; Sound. Lock Screen controls may be hidden while mixing.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>How do I restore Capstan Pro on a new iPhone?</h3>
+        <details class="faq-item"><summary>How do I restore Capstan Pro on a new iPhone?</summary>
           <p>Tap ⋯ → Me → Capstan Pro → Restore Purchases. Use the same Apple Account you used for the purchase.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>How do I manage subscriptions or request a refund?</h3>
+        <details class="faq-item"><summary>How do I manage subscriptions or request a refund?</summary>
           <p>All purchases are processed by Apple. Tap "Manage Subscription" under Capstan Pro to change or cancel plans, or tap "Request Refund" / visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>How do I change my widget or turn off online lookups?</h3>
+        <details class="faq-item"><summary>How do I change my widget or turn off online lookups?</summary>
           <p>Touch and hold the widget, then choose Edit Widget to switch layouts or change lyric settings. In Capstan, open ⋯ → Widgets &amp; Content to turn off online lyrics or motion artwork matching. Both are on by default. Changing the layout alone does not stop lookups.</p>
-        </section>
+        </details>
 
-        <section class="faq-item">
-          <h3>Do my tapes and settings sync across devices?</h3>
+        <details class="faq-item"><summary>Do my tapes and settings sync across devices?</summary>
           <p>With Pro, choose ⋯ → iCloud Sync and select what to sync. Imported audio is optional. If you turn off online lyrics or automatic motion artwork matching, other synced devices follow. Turn each option back on separately on each device.</p>
-        </section>
+        </details>
       </div>
     </div>
   </main>
-
   <footer class="site-footer">
-    <div class="footer-links" data-lang="zh-Hans">
-      <a href="index.html">作品介绍</a>
-      <a href="support.html">使用帮助</a>
-      <a href="privacy.html">隐私政策</a>
-      <a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>
+    <div class="shell foot-inner">
+      <a class="brand" href="index.html"><svg viewBox="0 0 44 30" width="42" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5">
+          <rect x="2" y="2" width="40" height="26" rx="6"/>
+          <circle cx="13" cy="14" r="4"/><circle cx="31" cy="14" r="4"/>
+          <path d="M9 27l3-5h20l3 5"/></svg><span>Capstan</span></a>
+      <div class="footer-links">
+        <a href="support.html"><span data-lang="zh-Hans">使用帮助</span><span data-lang="zh-Hant" class="hidden">使用說明</span><span data-lang="en" class="hidden">Support</span></a>
+        <a href="privacy.html"><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant" class="hidden">隱私權政策</span><span data-lang="en" class="hidden">Privacy policy</span></a>
+        <a href="mailto:olp1@vip.qq.com"><span data-lang="zh-Hans">联系作者</span><span data-lang="zh-Hant" class="hidden">聯絡作者</span><span data-lang="en" class="hidden">Contact</span> ↗</a>
+      </div>
+      <small>© 2026 Capstan</small>
     </div>
-    <div class="footer-links hidden" data-lang="zh-Hant">
-      <a href="index.html">作品介紹</a>
-      <a href="support.html">使用說明</a>
-      <a href="privacy.html">隱私權政策</a>
-      <a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>
-    </div>
-    <div class="footer-links hidden" data-lang="en">
-      <a href="index.html">Overview</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>
-    </div>
-
-    <div data-lang="zh-Hans">© 2026 Capstan · 个人独立开发作品说明页</div>
-    <div class="hidden" data-lang="zh-Hant">© 2026 Capstan · 個人獨立開發作品說明頁</div>
-    <div class="hidden" data-lang="en">© 2026 Capstan · Independent Developer Documentation</div>
-
     <div id="beian-box" class="beian-row hidden"></div>
   </footer>
-
-  <script src="beian.js"></script>
+  <script src="beian.js?v=46c"></script>
 </body>
 </html>

@@ -1,11 +1,3 @@
-/**
- * 备案号与多语切换配置（纯静态零依赖）。
- * 说明：
- * 1. 首次网站 ICP 备案审核通过后，将真实备案号填入 `icp`（例如 "粤ICP备2026000000号-1"），
- *    App 备案通过后可将 App 备案号填入 `appIcp`（例如 "粤ICP备2026000000号-1A"）。
- * 2. 若需悬挂公安联网备案号，填入 `police` 与 `policeCode` 即可自动展示。
- * 3. 在未取得备案号前保持为空字符串，不展示占位假号。
- */
 window.CAPSTAN_SITE = {
   contactEmail: "olp1@vip.qq.com",
   icp: "",
@@ -49,8 +41,14 @@ window.CAPSTAN_SITE = {
     var buttons = document.querySelectorAll(".lang-switch button[data-set-lang]");
     for (var j = 0; j < buttons.length; j++) {
       var b = buttons[j];
-      b.classList.toggle("active", b.getAttribute("data-set-lang") === lang);
+      var selected = b.getAttribute("data-set-lang") === lang;
+      b.classList.toggle("active", selected);
+      b.setAttribute("aria-pressed", String(selected));
     }
+    document.querySelectorAll("[data-screen]").forEach(function (image) {
+      if (!image.hidden) loadScreen(image);
+    });
+    document.querySelector(".nav").setAttribute("aria-label", {en: "Navigation", "zh-Hans": "主导航", "zh-Hant": "主導覽"}[lang]);
     var titleEl = document.querySelector('meta[name="page-title-' + lang + '"]');
     if (titleEl && titleEl.content) {
       document.title = titleEl.content;
@@ -85,7 +83,63 @@ window.CAPSTAN_SITE = {
     }
   }
 
+  function loadScreen(image) {
+    var name = ["rack", "case", "decks"][image.dataset.screen];
+    var src = "media/" + name + "-" + document.documentElement.lang + ".webp";
+    if (src !== image.getAttribute("src")) image.setAttribute("src", src);
+  }
+
+  function setUpPlayer() {
+    var keys = Array.from(document.querySelectorAll("[data-key]"));
+    var images = document.querySelectorAll("[data-deck]");
+    var captions = document.querySelectorAll("[data-status]");
+    var steps = Array.from(document.querySelectorAll("[data-step]"));
+    var screens = document.querySelectorAll("[data-screen]");
+    if (!keys.length) return;
+    function choose(key) {
+      document.body.dataset.model = key.dataset.key;
+      keys.forEach(function (button) {
+        button.setAttribute("aria-pressed", String(button === key));
+      });
+      images.forEach(function (image) {
+        image.setAttribute("aria-hidden", String(image.dataset.deck !== key.dataset.key));
+      });
+      captions.forEach(function (caption) {
+        caption.hidden = caption.dataset.status !== key.dataset.key;
+      });
+    }
+    function showStep(step) {
+      var id = step.dataset.step;
+      steps.forEach(function (button) {
+        var selected = step === button;
+        button.setAttribute("aria-expanded", String(selected));
+        document.getElementById(button.getAttribute("aria-controls")).hidden = !selected;
+      });
+      screens.forEach(function (image) {
+        image.hidden = image.dataset.screen !== id;
+        if (!image.hidden) loadScreen(image);
+      });
+    }
+    function bind(buttons, change) {
+      buttons.forEach(function (button, i) {
+        button.addEventListener("click", function () { change(button); });
+        button.addEventListener("keydown", function (event) {
+          var next = {ArrowLeft:i-1, ArrowRight:i+1, ArrowUp:i-1, ArrowDown:i+1, Home:0, End:buttons.length-1}[event.key];
+          if (next === undefined) return;
+          event.preventDefault();
+          var target = buttons[(next + buttons.length) % buttons.length];
+          target.focus();
+          change(target);
+        });
+      });
+    }
+    bind(keys, choose);
+    bind(steps, showStep);
+    choose(keys[0]);
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    setUpPlayer();
     var initial = detectLang();
     applyLang(initial);
     renderBeian();

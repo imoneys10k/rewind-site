@@ -3,31 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Capstan · 个人独立作品介绍</title>
-  <meta name="description" content="Capstan 是一款装在 iPhone 里的 3D 拟真随身听磁带机独立作品，支持 Apple Music 资料库、本地音频与公开歌单匹配导入，零账号、无广告。">
-  <meta name="page-title-zh-Hans" content="Capstan · 个人独立作品介绍">
-  <meta name="page-title-zh-Hant" content="Capstan · 個人獨立作品介紹">
-  <meta name="page-title-en" content="Capstan · Independent iOS Cassette Player">
+  <title>Capstan · iPhone 随身听</title>
+  <meta name="description" content="把你的音乐装进一盘磁带。切换四款随身听，从文件或 Apple Music 选歌，在 iPhone 上重温翻面的乐趣。">
+  <meta name="page-title-zh-Hans" content="Capstan · iPhone 随身听">
+  <meta name="page-title-zh-Hant" content="Capstan · iPhone 隨身聽">
+  <meta name="page-title-en" content="Capstan · Cassette Player for iPhone">
   <link rel="icon" type="image/png" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#e9edf0">
+  <link rel="stylesheet" href="style.css?v=46c">
 </head>
-<body>
+<body class="index">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <img src="icon.png" alt="Capstan 图标" width="28" height="28">
+        <svg viewBox="0 0 44 30" width="42" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5">
+          <rect x="2" y="2" width="40" height="26" rx="6"/>
+          <circle cx="13" cy="14" r="4"/><circle cx="31" cy="14" r="4"/>
+          <path d="M9 27l3-5h20l3 5"/></svg>
         <span>Capstan</span>
       </a>
       <nav class="nav" aria-label="主导航">
-        <a href="index.html" class="active" data-lang="zh-Hans">作品介绍</a>
-        <a href="support.html" data-lang="zh-Hans">使用帮助</a>
-        <a href="privacy.html" data-lang="zh-Hans">隐私政策</a>
+        <a href="index.html" aria-current="page" class="active" data-lang="zh-Hans">随身听</a>
+        <a href="support.html" data-lang="zh-Hans">帮助</a>
+        <a href="privacy.html" data-lang="zh-Hans">隐私</a>
 
-        <a href="index.html" class="active hidden" data-lang="zh-Hant">作品介紹</a>
-        <a href="support.html" class="hidden" data-lang="zh-Hant">使用說明</a>
-        <a href="privacy.html" class="hidden" data-lang="zh-Hant">隱私權政策</a>
+        <a href="index.html" aria-current="page" class="active hidden" data-lang="zh-Hant">隨身聽</a>
+        <a href="support.html" class="hidden" data-lang="zh-Hant">支援</a>
+        <a href="privacy.html" class="hidden" data-lang="zh-Hant">隱私</a>
 
-        <a href="index.html" class="active hidden" data-lang="en">Overview</a>
+        <a href="index.html" aria-current="page" class="active hidden" data-lang="en">Overview</a>
         <a href="support.html" class="hidden" data-lang="en">Support</a>
         <a href="privacy.html" class="hidden" data-lang="en">Privacy</a>
 
@@ -41,151 +45,101 @@
   </header>
 
   <main>
-    <!-- 简体中文 -->
-    <div data-lang="zh-Hans">
-      <section class="hero">
-        <img class="hero-icon" src="icon.png" alt="Capstan 应用图标" width="92" height="92">
-        <div><span class="badge">个人独立开发作品 · iOS</span></div>
-        <h1>Capstan</h1>
-        <p class="lead">把 iPhone 变成一台随身听。从「文件」导入音乐，或使用自己的 Apple Music 资料库。无需注册 Capstan 账号。</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="support.html">使用帮助与常见问题</a>
-          <a class="btn" href="privacy.html">阅读隐私政策</a>
+    <section class="shell stage" aria-labelledby="headline">
+      <div class="intro">
+        <div class="kicker"><i></i> STEREO CASSETTE PLAYER <em>/</em> iPhone</div>
+        <h1 id="headline"><span data-lang="zh-Hans">把音乐装进<br>一盘磁带。</span><span data-lang="zh-Hant" class="hidden">把音樂裝進<br>一盤磁帶。</span><span data-lang="en" class="hidden">Your music. <br>On tape.</span></h1>
+        <p><span data-lang="zh-Hans">从「文件」或 Apple Music 选歌。<br>排好 A、B 面，合上盖，按下播放键。</span><span data-lang="zh-Hant" class="hidden">從「檔案」或 Apple Music 選歌。<br>排好 A、B 面，闔上蓋，按下播放鍵。</span><span data-lang="en" class="hidden">Pick songs from Files or Apple Music. Arrange both sides, close the lid and press play.</span></p>
+      </div>
+      <svg class="edges" aria-hidden="true" width="0" height="0" focusable="false">
+        <defs>
+          <clipPath id="sport" clipPathUnits="objectBoundingBox">
+            <path transform="scale(.00234192 .001075269)" d="M36 294V174Q36 140 72 140H91Q91 133 98 133H116Q122 133 122 140H139Q139 133 146 133H165Q171 133 171 140H218V123Q244 109 279 123V140H293V123Q325 109 353 123V140Q391 140 391 176V226Q408 217 408 236V291Q408 301 392 301V441H403Q413 441 413 451V498Q413 510 393 510V573H405Q414 573 414 583V632Q414 641 394 641V704Q394 742 355 742H71Q33 742 33 703V642H20Q14 642 15 635L16 302Q16 294 22 294Z"/>
+          </clipPath>
+          <clipPath id="classic" clipPathUnits="objectBoundingBox">
+            <path transform="scale(.00234192 .001075269)" d="M51 181Q51 178 55 178H118V163H161V178H372V197H379V223H373V244H380V357H373V674H368V676H316V674H54Q51 674 51 670L49 341V269H51Z"/>
+          </clipPath>
+        </defs>
+      </svg>
+      <div class="visual" aria-label="Capstan">
+        <div class="scale" aria-hidden="true"><span>4</span><span>3</span><span>2</span><span>1</span></div>
+        <div class="product">
+            <img class="machine deck1" data-deck="1" src="media/model001.webp" alt="Capstan Model 001" width="603" height="1311" fetchpriority="high">
+            <img class="machine deck2" data-deck="2" src="media/model002.webp" alt="Capstan Model 002" width="603" height="1311" decoding="async" aria-hidden="true">
+            <img class="machine deck3" data-deck="3" src="media/model003.webp" alt="Capstan Model 003" width="603" height="1311" decoding="async" aria-hidden="true">
+            <img class="machine deck4" data-deck="4" src="media/model004.webp" alt="Capstan Model 004" width="603" height="1311" decoding="async" aria-hidden="true">
         </div>
-      </section>
-
-      <section class="grid" aria-label="主要特性">
-        <article class="card">
-          <h2>四台随身听</h2>
-          <p>打开盒盖，装入磁带，按下 PLAY。可以在金属质感的 Model 001 和半透明的 Model 002 之间切换。Capstan Pro 还提供可调色的 Model 003 和蓝银色的 Model 004。</p>
-        </article>
-        <article class="card">
-          <h2>把喜欢的歌排成两面</h2>
-          <p>在磁带架搜索歌曲、歌手或专辑。授权后，如果资料库里没有匹配项，会显示 Apple Music 的搜索结果。播放曲库歌曲需要相应订阅。本地文件无需订阅，App 不附带预录音乐。</p>
-        </article>
-        <article class="card">
-          <h2>磁带盒与桌面小组件</h2>
-          <p>为每盘磁带单独选主题，也可以统一整架的样式。用灵动小组件查看封面和歌词，或长按切换到透明小组件。部分磁带主题需要 Pro。</p>
-        </article>
-        <article class="card">
-          <h2>选择哪些内容联网</h2>
-          <p>Pro 可选用个人 iCloud 同步。动态封面自动匹配与在线歌词默认开启，查询时会向外部服务发送专辑编号或歌曲信息。可在「⋯」→「小组件与内容」分别关闭。</p>
-        </article>
-      </section>
-
-      <section class="card stack">
-        <h2>关于本页与作者联系</h2>
-        <p>本页面为独立开发者个人维护的作品说明与技术文档页，用于提供 Capstan（iOS）的使用帮助及隐私条款说明，不提供账号注册、社区互动或在线交易服务。</p>
-        <p>若您在使用过程中遇到问题，或有任何建议与反馈，欢迎通过电子邮件联系：<a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>。</p>
-      </section>
-    </div>
-
-    <!-- 繁体中文 -->
-    <div data-lang="zh-Hant" class="hidden">
-      <section class="hero">
-        <img class="hero-icon" src="icon.png" alt="Capstan 圖示" width="92" height="92">
-        <div><span class="badge">個人獨立開發作品 · iOS</span></div>
-        <h1>Capstan</h1>
-        <p class="lead">把 iPhone 變成一台隨身聽。從「檔案」匯入音樂，或使用自己的 Apple Music 資料庫。不必註冊 Capstan 帳號。</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="support.html">使用說明與常見問題</a>
-          <a class="btn" href="privacy.html">閱讀隱私權政策</a>
+      </div>
+      <div class="controls">
+        <div class="selector-title"><span><span data-lang="zh-Hans">切换主机</span><span data-lang="zh-Hant" class="hidden">切換主機</span><span data-lang="en" class="hidden">Switch decks</span></span><span class="line"></span><span>MODEL</span></div>
+        <div class="selectors" role="group" aria-label="Capstan Model">
+              <button type="button" data-key="1" aria-label="Model 001" aria-pressed="true">
+                <span class="lamp"></span><span class="digits">001</span>
+              </button>
+              <button type="button" data-key="2" aria-label="Model 002" aria-pressed="false">
+                <span class="lamp"></span><span class="digits">002</span>
+              </button>
+              <button type="button" data-key="3" aria-label="Model 003 Pro" aria-pressed="false">
+                <span class="lamp"></span><span class="digits">003</span>
+              </button>
+              <button type="button" data-key="4" aria-label="Model 004 Pro" aria-pressed="false">
+                <span class="lamp"></span><span class="digits">004</span>
+              </button>
         </div>
-      </section>
-
-      <section class="grid" aria-label="主要特色">
-        <article class="card">
-          <h2>四台隨身聽</h2>
-          <p>打開盒蓋，裝入磁帶，按下 PLAY。可以在金屬質感的 Model 001 和半透明的 Model 002 之間切換。Capstan Pro 還有可調色的 Model 003 與藍銀色的 Model 004。</p>
-        </article>
-        <article class="card">
-          <h2>把喜歡的歌排成兩面</h2>
-          <p>在磁帶架搜尋歌曲、歌手或專輯。授權後，若資料庫沒有相符項目，會顯示 Apple Music 的搜尋結果。播放曲庫歌曲需要相應訂閱。本機檔案不需訂閱，App 不附預錄音樂。</p>
-        </article>
-        <article class="card">
-          <h2>磁帶盒與主畫面小工具</h2>
-          <p>為每盤磁帶個別選主題，也能統一整架的樣式。用靈動小工具查看封面與歌詞，或按住切換為透明小工具。部分磁帶主題需使用 Pro。</p>
-        </article>
-        <article class="card">
-          <h2>選擇哪些內容連網</h2>
-          <p>Pro 可選用個人 iCloud 同步。動態封面自動匹配與線上歌詞預設開啟，查詢時會向外部服務傳送專輯編號或歌曲資訊。可在「⋯」→「小工具與內容」分別關閉。</p>
-        </article>
-      </section>
-
-      <section class="card stack">
-        <h2>關於本頁與聯絡方式</h2>
-        <p>本頁面為獨立開發者個人維護的作品介紹與技術說明頁，僅供查閱 Capstan（iOS）的使用協助與隱私權政策。</p>
-        <p>如在使用過程中遇到任何問題或有建議，歡迎來信至：<a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>。</p>
-      </section>
-    </div>
-
-    <!-- English -->
-    <div data-lang="en" class="hidden">
-      <section class="hero">
-        <img class="hero-icon" src="icon.png" alt="Capstan App Icon" width="92" height="92">
-        <div><span class="badge">Independent iOS Project</span></div>
-        <h1>Capstan</h1>
-        <p class="lead">Turn your iPhone into a portable cassette player. Bring music from Files or your Apple Music library. No Capstan account is required.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="support.html">Support &amp; FAQ</a>
-          <a class="btn" href="privacy.html">Privacy Policy</a>
+        <div class="chosen" aria-live="polite" aria-atomic="true"><div data-status="1"><strong>Model 001</strong> <span class="material"><span data-lang="zh-Hans">拉丝金属</span><span data-lang="zh-Hant" class="hidden">髮絲紋金屬</span><span data-lang="en" class="hidden">Brushed metal</span></span></div><div data-status="2" hidden><strong>Model 002</strong> <span class="material"><span data-lang="zh-Hans">紫色树脂</span><span data-lang="zh-Hant" class="hidden">紫色樹脂</span><span data-lang="en" class="hidden">Translucent resin</span></span></div><div data-status="3" hidden><strong>Model 003</strong> <span class="material"><span data-lang="zh-Hans">运动黄</span><span data-lang="zh-Hant" class="hidden">運動黃</span><span data-lang="en" class="hidden">Sport yellow</span></span> <b>PRO</b></div><div data-status="4" hidden><strong>Model 004</strong> <span class="material"><span data-lang="zh-Hans">经典蓝银</span><span data-lang="zh-Hant" class="hidden">經典藍銀</span><span data-lang="en" class="hidden">Blue &amp; silver</span></span> <b>PRO</b></div></div>
+      </div>
+    </section>
+    <section class="guide" aria-labelledby="guide">
+      <div class="shell guide-grid">
+        <div class="guide-copy">
+          <div class="kicker"><i></i> CAPSTAN <em>/</em> SIDE A</div>
+          <h2 id="guide"><span data-lang="zh-Hans">你的第一盘磁带</span><span data-lang="zh-Hant" class="hidden">你的第一盤磁帶</span><span data-lang="en" class="hidden">Your first tape</span></h2>
+          <div class="guide-steps">
+            <div class="step">
+              <h3><button type="button" data-step="0" aria-expanded="true" aria-controls="step0"><span class="order">01</span><span data-lang="zh-Hans">编排曲目</span><span data-lang="zh-Hant" class="hidden">編排曲目</span><span data-lang="en" class="hidden">Pick your tracks</span><i></i></button></h3>
+              <p id="step0"><span data-lang="zh-Hans">打开磁带架，从「文件」导入音乐，或搜索 Apple Music。给 A 面选首开场曲，把最喜欢的那首留在 B 面。</span><span data-lang="zh-Hant" class="hidden">打開磁帶架，從「檔案」匯入音樂，或搜尋 Apple Music。給 A 面挑首開場曲，把最喜歡的那首留在 B 面。</span><span data-lang="en" class="hidden">Open the rack to import music from Files or search Apple Music. Pick an opener for Side A and save a favorite for Side B.</span></p>
+            </div>
+            <div class="step">
+              <h3><button type="button" data-step="1" aria-expanded="false" aria-controls="step1"><span class="order">02</span><span data-lang="zh-Hans">装上磁带</span><span data-lang="zh-Hant" class="hidden">裝上磁帶</span><span data-lang="en" class="hidden">Load your tape</span><i></i></button></h3>
+              <p id="step1" hidden><span data-lang="zh-Hans">挑一张盒面，给磁带起名。打开盒盖，把磁带装进随身听。播完一面，亲手翻到另一面。</span><span data-lang="zh-Hant" class="hidden">挑一張盒面，為磁帶取名。打開盒蓋，把磁帶裝進隨身聽。播完一面，親手翻到另一面。</span><span data-lang="en" class="hidden">Choose a cover and name your tape. Open the case, load it into the player and flip it when the side ends.</span></p>
+            </div>
+            <div class="step">
+              <h3><button type="button" data-step="2" aria-expanded="false" aria-controls="step2"><span class="order">03</span><span data-lang="zh-Hans">选台随身听</span><span data-lang="zh-Hant" class="hidden">選台隨身聽</span><span data-lang="en" class="hidden">Choose a deck</span><i></i></button></h3>
+              <p id="step2" hidden><span data-lang="zh-Hans">在「主机与设置」切换金属和树脂机身。Capstan Pro 还可选 Model 003 和 004，解锁更多磁带主题与 iCloud 同步。</span><span data-lang="zh-Hant" class="hidden">在「主機與設定」切換金屬和樹脂機身。Capstan Pro 還可選 Model 003 和 004，解鎖更多磁帶主題與 iCloud 同步。</span><span data-lang="en" class="hidden">Switch between the metal and resin players in Decks &amp; Settings. Capstan Pro adds Models 003 and 004, more tape themes and iCloud sync.</span></p>
+            </div>
+          </div>
+          <a class="more" href="support.html"><span data-lang="zh-Hans">使用帮助</span><span data-lang="zh-Hant" class="hidden">使用說明</span><span data-lang="en" class="hidden">Get support</span> <span aria-hidden="true">↗</span></a>
         </div>
-      </section>
-
-      <section class="grid" aria-label="Highlights">
-        <article class="card">
-          <h2>Four cassette decks</h2>
-          <p>Open the door, load a tape and press PLAY. Switch between the metal Model 001 and translucent Model 002. Capstan Pro adds Model 003 with custom colors and Model 004 in blue and silver.</p>
-        </article>
-        <article class="card">
-          <h2>Choose the tracks on each side</h2>
-          <p>Search the rack for songs, artists or albums. With permission, Apple Music results appear when your library has no match. Catalog streaming requires an Apple Music subscription. Local files play without one. No prerecorded music is included.</p>
-        </article>
-        <article class="card">
-          <h2>Tape cases and Home Screen widgets</h2>
-          <p>Choose a theme for each cassette or set one for the whole rack. Use the Dynamic Widget for artwork and lyrics, or touch and hold to change to the Transparent Widget. Some themes require Pro.</p>
-        </article>
-        <article class="card">
-          <h2>Choose what connects</h2>
-          <p>Personal iCloud sync is optional with Pro. Motion artwork matching and online lyrics are on by default and send album IDs or track details to external services. Manage each in ⋯ → Widgets &amp; Content.</p>
-        </article>
-      </section>
-
-      <section class="card stack">
-        <h2>About &amp; Contact</h2>
-        <p>This static documentation page is maintained by an independent developer to provide support information and the privacy policy for Capstan on iOS.</p>
-        <p>Questions or feedback are always welcome at <a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>.</p>
-      </section>
-    </div>
+        <div class="screen">          <img data-screen="0" src="media/rack-zh-Hans.webp" width="462" height="1004" alt="" loading="lazy" >
+          <img data-screen="1" src="media/case-zh-Hans.webp" width="462" height="1004" alt="" loading="lazy" hidden>
+          <img data-screen="2" src="media/decks-zh-Hans.webp" width="462" height="1004" alt="" loading="lazy" hidden>
+        </div>
+      </div>
+    </section>
+    <section class="shell note">
+      <img loading="lazy" src="icon.png" alt="" width="68" height="68">
+      <div>
+        <h2>Capstan <span> / iPhone</span></h2>
+        <p><span data-lang="zh-Hans">无需注册。自备音乐即可使用，在线播放 Apple Music 曲库需另行订阅。</span><span data-lang="zh-Hant" class="hidden">無須註冊。自備音樂即可使用，串流播放 Apple Music 曲庫需另行訂閱。</span><span data-lang="en" class="hidden">No Capstan account required. Bring your own music. Streaming the Apple Music catalog requires a separate subscription.</span></p>
+      </div>
+      <a href="privacy.html" class="more"><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant" class="hidden">隱私權政策</span><span data-lang="en" class="hidden">Privacy policy</span> <span aria-hidden="true">↗</span></a>
+    </section>
   </main>
-
   <footer class="site-footer">
-    <div class="footer-links" data-lang="zh-Hans">
-      <a href="index.html">作品介绍</a>
-      <a href="support.html">使用帮助</a>
-      <a href="privacy.html">隐私政策</a>
-      <a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>
+    <div class="shell foot-inner">
+      <a class="brand" href="index.html"><svg viewBox="0 0 44 30" width="42" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5">
+          <rect x="2" y="2" width="40" height="26" rx="6"/>
+          <circle cx="13" cy="14" r="4"/><circle cx="31" cy="14" r="4"/>
+          <path d="M9 27l3-5h20l3 5"/></svg><span>Capstan</span></a>
+      <div class="footer-links">
+        <a href="support.html"><span data-lang="zh-Hans">使用帮助</span><span data-lang="zh-Hant" class="hidden">使用說明</span><span data-lang="en" class="hidden">Support</span></a>
+        <a href="privacy.html"><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant" class="hidden">隱私權政策</span><span data-lang="en" class="hidden">Privacy policy</span></a>
+        <a href="mailto:olp1@vip.qq.com"><span data-lang="zh-Hans">联系作者</span><span data-lang="zh-Hant" class="hidden">聯絡作者</span><span data-lang="en" class="hidden">Contact</span> ↗</a>
+      </div>
+      <small>© 2026 Capstan</small>
     </div>
-    <div class="footer-links hidden" data-lang="zh-Hant">
-      <a href="index.html">作品介紹</a>
-      <a href="support.html">使用說明</a>
-      <a href="privacy.html">隱私權政策</a>
-      <a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>
-    </div>
-    <div class="footer-links hidden" data-lang="en">
-      <a href="index.html">Overview</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="mailto:olp1@vip.qq.com">olp1@vip.qq.com</a>
-    </div>
-
-    <div data-lang="zh-Hans">© 2026 Capstan · 个人独立开发作品说明页</div>
-    <div class="hidden" data-lang="zh-Hant">© 2026 Capstan · 個人獨立開發作品說明頁</div>
-    <div class="hidden" data-lang="en">© 2026 Capstan · Independent Developer Documentation</div>
-
     <div id="beian-box" class="beian-row hidden"></div>
   </footer>
-
-  <script src="beian.js"></script>
+  <script src="beian.js?v=46c"></script>
 </body>
 </html>
